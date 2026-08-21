@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Frontend Development"
+  short_description: "Standards for maintainable Vue mobile frontend work"
+  default_prompt: "使用 $mobile-frontend-development 按当前项目约定完成并验证这个 Vue 移动端开发任务。"
